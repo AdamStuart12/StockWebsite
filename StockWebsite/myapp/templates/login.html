@@ -1,0 +1,52 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'login.css' %}">
+    <script>
+        var csrftoken = "{{ csrf_token }}";
+    </script>
+    <script src="{% static 'login.js' %}"></script>
+</head>
+<body>
+    <div id="register_container">
+        <div id="form_container">
+            <h1>Login</h1>
+            
+            <div class="form_group">
+                <p class="label_text">Username:</p>
+                <input type="text" name="username" id="id_username" required class="input_field">
+            </div>
+            <br>
+            <div class="form_group">
+                <p class="label_text">Password:</p>
+                <input type="text" name="username" id="id_password" required class="input_field">
+            </div>
+            <br>
+
+            <button id="login_button" onclick=loginUser()>Login</button>
+            <br>
+
+        </div>
+
+        <hr style="height:2px;border-width:0;color:#cccccc;background-color:#cccccc;width:90%">
+        
+
+        <div id="register_link" class="form_button_container">
+            <div id="login_link_button" class="form_button" onclick="location.href='{% url 'registerPage' %}'">
+                <p>Dont have an account? Register here</p>
+            </div>
+        </div>
+
+        <div id="guest_link" class="form_button_container" style="margin-bottom:16px;">
+            <div id="guest_link_button" class="form_button" onclick="location.href='{% url 'portfolio' %}'">
+                <p>Continue as guest</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

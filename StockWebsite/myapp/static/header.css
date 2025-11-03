@@ -1,0 +1,26 @@
+#header {
+    width: 100%;
+    margin-inline: auto;
+    /*height: 70px;*/
+    /*outline: 2px solid #cccccc;*/
+    display: flex;
+    background-color: #6fc072;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+
+.nav_button {
+    width: 150px;
+    height: 40px;
+    background-color: #81c883;
+    /*text-align: center;*/
+    margin: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center; /* Align horizontal */
+    align-items: center;
+
+    color:#2c3e50; 
+ 
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}

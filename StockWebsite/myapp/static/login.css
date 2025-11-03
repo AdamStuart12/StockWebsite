@@ -1,0 +1,62 @@
+#form_container {
+    width: 100%;
+    margin-inline: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+#register_container {
+    width: 350px;
+    margin-inline: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    /*outline: 2px solid #cccccc;*/
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.form_group {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*align-items: flex-start;*/
+}
+
+.label_text {
+    font-size: 18px;
+    margin: 0px;
+    padding: 0px;
+    margin-inline: auto;
+    float:left;
+}
+
+.input_field {
+    width: 60%;
+    font-size: 16px;
+    margin-inline: auto;
+    /*float:right;*/
+}
+
+.form_button_container {
+    width: 320px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    outline: 2px solid #cccccc;
+    cursor: pointer;
+    margin:10px;
+}
+
+#login_button {
+    font-size: 16px;
+}

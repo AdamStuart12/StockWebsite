@@ -1,0 +1,33 @@
+.stock_button {
+    width: 200px;
+    height: 100px;
+    background-color: #cccccc;
+    text-align: center;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#searchbar_container {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+#stock_searchbar {
+  width: 50%;
+  margin-inline: auto;
+  font-size: 18px;;
+}
+
+#stock_list_container {
+    width: 90%;
+    margin-inline: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}

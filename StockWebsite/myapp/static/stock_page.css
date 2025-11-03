@@ -1,0 +1,89 @@
+#body_container {
+    margin-inline: auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#stock_info_container {
+    
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding: 20px;
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#exchange_container {
+    margin-left:10px;
+    margin-right:5px;
+}
+
+.buy_sell_container {
+
+}
+
+#title_container {
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding-top:1px;
+}
+
+#stock_name_title {
+    font-size:2.5rem; 
+    font-weight:700; 
+    color:#2c3e50; 
+    margin-bottom:0em;
+    letter-spacing:1px;
+}
+
+#stock_price_title {
+    font-size:2rem; 
+    font-weight:600; 
+    color:#2c3e50; 
+    margin-bottom:0em;
+}
+
+#price_span {
+    color:#4CAF50;
+}
+
+.buy_sell_input {
+    width:95%;
+} 
+
+#buy_button {
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+#sell_button {
+    background-color: #f44336; /* Red */
+    border: none;
+    color: white;
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}

@@ -1,0 +1,12 @@
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'header.css' %}">
+
+<div id="header">
+    <div id="portfolio_button", class="nav_button", onclick="location.href='{% url 'portfolio' %}'">
+        <h2>Portfolio</h2>
+    </div>
+    <div id="stocks_button", class="nav_button", onclick="location.href='{% url 'stockList' %}'">
+        <h2>Stocks</h2>
+    </div>
+</div>

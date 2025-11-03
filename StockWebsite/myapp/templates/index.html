@@ -1,0 +1,19 @@
+
+
+<div>
+  <h1>Home page</h1>
+</div>
+
+
+<script>
+
+    // When button clicker get ticker of the stock that was clicked
+
+    var ticker = "AAPL"
+
+    localStorage.setItem("Ticker", ticker)
+
+    window.location.href = "http://127.0.0.1:8000/viewStock?ticker=" + ticker;
+  
+</script>
+

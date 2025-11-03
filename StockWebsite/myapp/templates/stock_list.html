@@ -1,0 +1,31 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Stocks</title>
+    
+    <link rel="stylesheet" href="{% static 'stock_list.css' %}">
+</head>
+
+<body style="margin: 0px; padding: 0px;">
+    
+    {% include "header.html" %}
+
+    <div id="searchbar_container">
+        <input type="text" id="stock_searchbar" placeholder="Search for a stock...">
+    </div>
+
+    <div id="stock_list_container">
+        {% for stock in data %}
+            <div class="stock_button" onclick="location.href='{% url 'viewStock' %}?ticker={{ stock.symbol }}'">
+                <p>{{ stock.symbol }}</p>
+                <p>{{ stock.name }}</p>
+            </div>
+        {% endfor %}
+    </div>
+    
+</body>
+</html>

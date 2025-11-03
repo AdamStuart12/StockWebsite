@@ -1,0 +1,57 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Stocks</title>
+    
+    <link rel="stylesheet" href="{% static 'stock_page.css' %}">
+    <script src="{% static 'stock_page.js' %}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body onload="loadStockInfo()" style="margin: 0px; padding: 0px;">
+
+    {% include "header.html" %}
+
+    <div id="title_container">
+        <h1 id="stock_name_title"> </h1>
+        <h1 id="stock_price_title"> </h1>
+        <br>
+    </div>
+    
+    <div id="body_container">
+        <br>
+        <div id="stock_info_container">
+            <div>
+                <div style="width: 800px;"><canvas id="stock_data"></canvas></div>
+            </div>
+            
+            <div id="exchange_container">
+                <div id="buy_container" class="buy_sell_container">
+                    <h2>Buy Stocks</h2>
+                    <p id="current_price_label">Current Price:</p>
+                    <p id="cash_available_label">Available Cash:</p>
+                    <p id="max_buyable_label">Maximum Buyable:</p>
+                    
+                    <input type="number" id="buy_quantity_input" class="buy_sell_input" name="quantity" min="1" placeholder="Buy Quantity">
+                    <div id="buy_button" onclick="buyStock()">Buy</div>
+                </div>
+
+                <div id="sell_container" class="buy_sell_container">
+                    <h2>Sell Stocks</h2>
+                    <p id="owned_quantity_label">Stocks Owned:</p>
+                    <input type="number" id="sell_quantity_input" class="buy_sell_input" name="quantity" min="1" placeholder="Sell Quantity">
+                    <div id="sell_button" onclick="sellStock()">Sell</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    
+</body>
+</html>
